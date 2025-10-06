@@ -1,7 +1,7 @@
 spring:
   datasource:
     driver-class-name: oracle.jdbc.driver.OracleDriver
-    url: jdbc:oracle:thin:@dbe3db_medium?TNS_ADMIN=./Wallet_dbe3db
+    url: jdbc:oracle:thin:@dbe3db_medium
     username: USUARIO
     password: $cl4v3S3gur4$de12bits
     hikari:
